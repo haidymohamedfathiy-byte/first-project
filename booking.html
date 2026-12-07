@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>GlamHub - احجزي موعدك</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2 class="logo">GlamHub 💄</h2>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="artists.html">الميكب آرتيست</a></li>
+            <li><a href="booking.html">الحجز</a></li>
+            <li><a href="about.html">عن الموقع</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <div class="booking-card">
+            <div id="formStep">
+                <h1 class="page-title" style="margin-bottom: 10px;">احجزي موعدك الآن 💄</h1>
+                <p style="color: #777; margin-bottom: 25px;">املئي البيانات التالية وسنتواصل معكِ لتأكيد الحجز</p>
+
+                <form id="bookingForm" onsubmit="submitBooking(event)">
+                    <!-- القائمة الأولى: اختيار الميكب آرتيست -->
+                    <div class="input-group">
+                        <label>اختاري الميكب آرتيست</label>
+                        <select id="artistSelect" class="form-input" onchange="updatePrices()" required>
+                            <option value="Haidy Mohamed">Haidy Mohamed - القاهرة</option>
+                            <option value="Nourhan Mahmoud">Nourhan Mahmoud - الجيزة</option>
+                            <option value="Mariam Tarek">Mariam Tarek - الإسكندرية</option>
+                        </select>
+                    </div>
+
+                    <!-- القائمة الثانية: اختيارات الأسعار تتغير تلقائياً حسب البنت -->
+                    <div class="input-group">
+                        <label>اختاري الباكدج / السعر</label>
+                        <select id="packageSelect" class="form-input" required>
+                            <!-- بتتملي تلقائياً بالجافاسكريبت -->
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>الاسم بالكامل</label>
+                        <input type="text" id="clientName" placeholder="اكتبي اسمك هنا..." required class="form-input">
+                    </div>
+
+                    <div class="input-group">
+                        <label>رقم الموبايل</label>
+                        <input type="tel" id="clientPhone" placeholder="01xxxxxxxxx" required class="form-input">
+                    </div>
+
+                    <div class="input-group">
+                        <label>تاريخ المناسبة</label>
+                        <input type="date" id="bookingDate" required class="form-input">
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">تأكيد الحجز</button>
+                </form>
+            </div>
+
+            <!-- رسالة التأكيد بعد إرسال الفورم -->
+            <div id="successStep" style="display: none;">
+                <div class="success-icon">✓</div>
+                <h2 style="color: #2e7d32; margin-bottom: 10px;">تم استلام حجزك بنجاح!</h2>
+                <p id="bookingSummary" style="color: #555; line-height: 1.7;"></p>
+                <button onclick="resetBooking()" class="btn" style="margin-top: 20px;">حجز موعد آخر</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 - مشروع GlamHub</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

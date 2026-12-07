@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>لوحة التحكم - GlamHub</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-box { background: white; max-width: 900px; margin: 30px auto; padding: 25px; border-radius: 15px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; text-align: right; }
+        th, td { padding: 12px; border-bottom: 1px solid #eee; }
+        th { background-color: #fce4ec; color: #880e4f; }
+        .del-btn { background: #c62828; color: white; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2 class="logo">GlamHub 💄</h2>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="artists.html">الميكب آرتيست</a></li>
+            <li><a href="booking.html">الحجز</a></li>
+            <li><a href="admin.html">لوحة التحكم</a></li>
+        </ul>
+    </nav>
+
+    <div class="admin-box">
+        <h2 style="color: #880e4f;">📋 جدول حجوزات العملاء</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>العميلة</th>
+                    <th>الموبايل</th>
+                    <th>الميكب آرتيست</th>
+                    <th>الباكدج</th>
+                    <th>التاريخ</th>
+                    <th>حذف</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+    <script>
+        // 1. دالة جلب الحجوزات من السيرفر وعرضها في الجدول
+        async function getBookings() {
+            const res = await fetch('/api/bookings');
+            const data = await res.json();
+
+            const table = document.getElementById('tableBody');
+            table.innerHTML = '';
+
+            data.forEach(item => {
+                table.innerHTML += `
+                    <tr>
+                        <td>${item.clientName}</td>
+                        <td>${item.clientPhone}</td>
+                        <td>${item.artistName}</td>
+                        <td>${item.chosenPackage}</td>
+                        <td>${item.bookingDate}</td>
+                        <td><button class="del-btn" onclick="deleteItem(${item.id})">حذف</button></td>
+                    </tr>
+                `;
+            });
+        }
+
+        // 2. دالة حذف حجز وتحديث الجدول
+        async function deleteItem(id) {
+            await fetch('/api/bookings/' + id, { method: 'DELETE' });
+            getBookings();
+        }
+
+        // تشغيل العرض أول ما الصفحة تفتح
+        getBookings();
+    </script>
+</body>
+</html>
+

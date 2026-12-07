@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowUp - بروفايل الميكب آرتيست</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2 class="logo">GlowUp 💄</h2>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="artists.html">الميكب آرتيست</a></li>
+            <li><a href="booking.html">الحجز</a></li>
+            <li><a href="about.html">عن الموقع</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <!-- 1. رأس البروفايل (الصورة + الاسم + التقييم + زرار الحجز) -->
+        <div class="profile-header">
+            <img id="profImg" src="" alt="صورة البروفايل" class="profile-main-img">
+            <div class="profile-info">
+                <h1 id="profName" style="color: #880e4f; margin-bottom: 8px;"></h1>
+                <div id="profRating" class="rating-badge"></div>
+                <p id="profBio" style="color: #555; margin: 12px 0;"></p>
+                <a href="booking.html" class="btn">احجزي موعدك معها الآن 💄</a>
+            </div>
+        </div>
+
+        <!-- 2. قسم الأسعار والمناطق جنب بعض -->
+        <div class="profile-details-grid">
+            <!-- قائمة الأسعار -->
+            <div class="detail-box">
+                <h3>💰 قائمة الأسعار</h3>
+                <ul id="profPrices" class="price-list"></ul>
+            </div>
+
+            <!-- المناطق التي تغطيها -->
+            <div class="detail-box">
+                <h3>📍 المناطق التي تذهب إليها</h3>
+                <div id="profAreas" class="areas-tags"></div>
+            </div>
+        </div>
+
+        <!-- 3. معرض صور أعمالها -->
+        <div class="detail-box" style="max-width: 900px; margin: 30px auto;">
+            <h3>🖼️ معرض أعمالها</h3>
+            <div id="profGallery" class="gallery-grid" style="margin-top: 20px;"></div>
+        </div>
+
+        <!-- 4. آراء وتقييمات العملاء -->
+        <div class="detail-box" style="max-width: 900px; margin: 30px auto;">
+            <h3>⭐ آراء وتقييمات العملاء</h3>
+            <div id="profReviews" class="reviews-list"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 - مشروع GlowUp</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

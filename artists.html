@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowUp - الميكب آرتيست</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2 class="logo">GlowUp 💄</h2>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="artists.html">الميكب آرتيست</a></li>
+            <li><a href="booking.html">الحجز</a></li>
+            <li><a href="about.html">عن الموقع</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <div class="top-bar">
+            <h1 class="page-title" style="margin: 0;">نخبة الميكب آرتيست لدينا ✨</h1>
+            
+            <div class="search-wrapper">
+                <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" stroke="#d63384" stroke-width="2" fill="none">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" id="searchInput" onkeyup="searchArtists()" placeholder="ابحثي بالاسم..." class="search-input">
+            </div>
+        </div>
+        
+        <div class="grid">
+            <!-- كارت هايدي -->
+            <a href="profile.html?artist=haidy" class="card-link">
+                <div class="card">
+                    <img src="images/Haidy/haidy-profile.jpg" alt="Haidy Mohamed" class="artist-avatar">
+                    <h3>Haidy Mohamed</h3>
+                    <p>مكياج عرائس ناعم</p>
+                    <span class="view-profile-text">عرض البروفايل والأعمال ←</span>
+                </div>
+            </a>
+
+            <!-- كارت نورهان -->
+            <a href="profile.html?artist=nourhan" class="card-link">
+                <div class="card">
+                    <img src="images/Nourhan/nourhan-profile.jpg" alt="Nourhan Mahmoud" class="artist-avatar">
+                    <h3>Nourhan Mahmoud</h3>
+                    <p>سواريه وخطوبة</p>
+                    <span class="view-profile-text">عرض البروفايل والأعمال ←</span>
+                </div>
+            </a>
+
+            <!-- كارت مريم -->
+            <a href="profile.html?artist=mariam" class="card-link">
+                <div class="card">
+                    <img src="images/Mariam/mariam-profile.jpg" alt="Mariam Tarek" class="artist-avatar">
+                    <h3>Mariam Tarek</h3>
+                    <p>مكياج سينمائي وعرائس</p>
+                    <span class="view-profile-text">عرض البروفايل والأعمال ←</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 - مشروع GlowUp</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

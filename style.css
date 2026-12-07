@@ -1,0 +1,442 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff8f9;
+    color: #333;
+}
+
+/* القائمة العلوية */
+nav {
+    background-color: #ffffff;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    color: #d63384;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #d63384;
+}
+
+/* قسم الترحيب في الهوم */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #880e4f;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    background-color: #d63384;
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ad1457;
+}
+
+/* الكروت */
+.container {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.page-title {
+    color: #880e4f;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+    color: #d63384;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.price {
+    font-weight: bold;
+    color: #222;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* صفحة عن الموقع */
+.about-box {
+    background: white;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* شريط العنوان والسيرش على اليمين */
+.top-bar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 950px;
+    margin: 0 auto 35px;
+    gap: 15px;
+}
+
+.search-wrapper {
+    position: relative;
+    width: 320px;
+}
+
+.search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 42px 12px 15px;
+    border: 1.5px solid #f8bbd0;
+    border-radius: 25px;
+    font-size: 14px;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #d63384;
+}
+
+/* تنسيق صفحة الحجز */
+.booking-card {
+    background: white;
+    max-width: 500px;
+    margin: 10px auto;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    border-top: 4px solid #d63384;
+}
+
+.input-group {
+    text-align: right;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #fafafa;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-input:focus {
+    border-color: #d63384;
+    background-color: #fff;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0 auto 15px;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    margin-top: 60px;
+}
+/* تنسيق أزرار الكارت ومعرض الأعمال */
+.card-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #d63384;
+    border: 2px solid #d63384;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background-color: #fce4ec;
+}
+
+/* نافذة معرض الصور */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.gallery-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 750px;
+    max-height: 85vh;
+    overflow-y: auto;
+    text-align: center;
+    position: relative;
+}
+
+
+.close-btn {
+    position: absolute;
+    top: 15px; left: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #888;
+}
+
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.work-img {
+    width: 210px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #f8bbd0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.artist-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f8bbd0;
+    margin-bottom: 12px;
+}
+
+.price-list {
+    list-style: none;
+    background-color: #fff8f9;
+    border: 1px solid #fce4ec;
+    border-radius: 12px;
+    padding: 12px 15px;
+    margin: 15px 0;
+}
+
+.price-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px dashed #f8bbd0;
+    font-size: 14px;
+}
+/* تنسيق كروت صفحة الميكب آرتيست البسيطة */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-link .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-link .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(214, 51, 132, 0.15);
+}
+
+.view-profile-text {
+    display: inline-block;
+    margin-top: 10px;
+    color: #d63384;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* تنسيق صفحة البروفايل الكاملة */
+.profile-header {
+    background: white;
+    max-width: 900px;
+    margin: 0 auto 30px;
+    padding: 35px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-align: right;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    flex-wrap: wrap;
+}
+
+.profile-main-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #f8bbd0;
+}
+
+.rating-badge {
+    display: inline-block;
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.profile-details-grid {
+    display: flex;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.detail-box {
+    background: white;
+    flex: 1;
+    min-width: 300px;
+    padding: 25px 30px;
+    border-radius: 20px;
+    text-align: right;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.detail-box h3 {
+    color: #880e4f;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+/* تنسيق تاجات المناطق */
+.areas-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.area-tag {
+    background-color: #fce4ec;
+    color: #880e4f;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* تنسيق آراء العملاء */
+.review-item {
+    background-color: #fff8f9;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border-right: 4px solid #d63384;
+}
+
+
+
